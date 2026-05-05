@@ -1,0 +1,108 @@
+
+
+
+:root{
+    --color-white: hsl(0, 0%, 100%);
+    --slate-300: hsl(212, 45%, 89%); 
+    --slate-500: hsl(216, 15%, 48%);
+    --slate-900: hsl(218, 44%, 22%);
+
+}
+
+@font-face {
+    font-family: 'Ubuntu', sans-serif;
+    font-style: normal;
+    font-weight: bold;
+    font-display: swap;
+    src: url(assets/font/Ubuntu-Bold.ttf);
+    src: url(assets/font/Ubuntu-Medium.ttf);
+    src: url(assets/font/Ubuntu-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Ubuntu', sans-serif;
+}
+body{
+    background-color: var(--slate-300);
+}
+
+/* Mobile style design section */
+@media screen and (max-width:760px) {
+    .content{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 90px;
+    }
+    .content-image img{
+        border: 1px solid var(--color-white);
+        border-radius: 10px;
+        width: 240px;   /* fixed width */
+        height: auto;
+    }
+    .wrapper{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        width: 230px;
+        margin: 20px;
+        padding: 20px;
+        background-color: var(--color-white);
+        border: 1px solid var(--color-white);
+        border-radius: 10px;
+
+    }
+    .heading{
+        font-size: 16px;
+        color: var(--slate-900);
+        text-align: center;
+    }
+    .sub-heading{
+        font-size: 14px;
+        padding-top: 15px;
+        color: var(--slate-500);
+        text-align: center;
+    }
+}
+/* Desktop style design section  */
+@media screen and (min-width: 769px){
+    .content{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 90px;
+    }
+    .wrapper{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        width: 230px;
+        margin: 20px;
+        padding: 20px;
+        background-color: var(--color-white);
+        border: 1px solid var(--color-white);
+        border-radius: 10px;
+    }
+    .content-image img{
+        border: 1px solid var(--color-white);
+        border-radius: 10px;
+        width: 240px;   /* fixed width */
+        height: auto;
+    }
+    .heading{
+        font-size: 17px;
+        color: var(--slate-900);
+        text-align: center;
+    }
+    .sub-heading{
+        font-size: 14px;
+        padding-top: 15px;
+        color: var(--slate-500);
+        text-align: center;
+    }
+}
